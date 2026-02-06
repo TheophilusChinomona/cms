@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_hero_sections",
+  "info": {
+    "displayName": "Hero Section",
+    "description": "Hero section with title, subtitle and background image"
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "ctaText": {
+      "type": "string"
+    },
+    "ctaLink": {
+      "type": "string"
+    }
+  }
+}

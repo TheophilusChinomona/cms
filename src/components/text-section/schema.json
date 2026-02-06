@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_text_sections",
+  "info": {
+    "displayName": "Text Section",
+    "description": "Rich text content section"
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "alignment": {
+      "type": "enumeration",
+      "enum": ["left", "center", "right"],
+      "default": "left"
+    }
+  }
+}

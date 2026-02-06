@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "strategic_partners",
+  "info": {
+    "singularName": "strategic-partner",
+    "pluralName": "strategic-partners",
+    "displayName": "Strategic Partner",
+    "description": "Strategic partner companies"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "location": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "referenceLink": {
+      "type": "string"
+    },
+    "phoneNumber": {
+      "type": "string"
+    }
+  }
+}

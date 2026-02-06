@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_cta_sections",
+  "info": {
+    "displayName": "CTA Section",
+    "description": "Call to action section"
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonLink": {
+      "type": "string"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#1E3A5F"
+    }
+  }
+}

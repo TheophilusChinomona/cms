@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_services_grids",
+  "info": {
+    "displayName": "Services Grid",
+    "description": "Grid of services"
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Our Services"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": ["all", "security", "property", "business", "vehicle"],
+      "default": "all"
+    },
+    "limit": {
+      "type": "integer",
+      "default": 6
+    }
+  }
+}

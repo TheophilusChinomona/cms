@@ -1,0 +1,73 @@
+{
+  "kind": "collectionType",
+  "collectionName": "events",
+  "info": {
+    "singularName": "event",
+    "pluralName": "events",
+    "displayName": "Event",
+    "description": "Golf events and corporate gatherings"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "golf",
+        "corporate",
+        "charity",
+        "cot",
+        "csir",
+        "ilgm",
+        "other"
+      ],
+      "default": "golf"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "date": {
+      "type": "date"
+    },
+    "location": {
+      "type": "string"
+    },
+    "venue": {
+      "type": "json"
+    },
+    "contact": {
+      "type": "json"
+    },
+    "hero": {
+      "type": "json"
+    },
+    "content": {
+      "type": "json"
+    },
+    "heroCarousel": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "gallery": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "contentSections": {
+      "type": "json"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Content Update Webhook",
+  "url": "https://your-site.com/api/webhook/strapi",
+  "events": ["entry.publish", "entry.unpublish"],
+  "headers": {
+    "Authorization": "Bearer your-webhook-secret"
+  }
+}
